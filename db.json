@@ -1,0 +1,41 @@
+{
+    "users": [
+    {
+      "id": "1",
+      "name": "Luis Mario",
+      "email": "luis@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "2",
+      "name": "Maria Gomez",
+      "email": "maria@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "3",
+      "name": "Carlos Perez",
+      "email": "carlos@gmail.com",
+      "password": "abcdef"
+    },
+    {
+      "id": "4",
+      "name": "Ana Rodriguez",
+      "email": "ana@gmail.com",
+      "password": "654321"
+    },
+    {
+      "id": "5",
+      "name": "Dylan Suarez",
+      "email": "dylan@gmail.com",
+      "password": "543211"
+    },
+
+    {
+        "id": "6",
+        "name": "juan Perez",
+        "email": "juan@gmail.com",
+        "password": "98765"
+    }
+    ]
+}
